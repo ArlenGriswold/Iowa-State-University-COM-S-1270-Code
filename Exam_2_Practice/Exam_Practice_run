@@ -1,0 +1,9 @@
+
+def remove_pair2(lst):
+    if len(lst) > 1:
+        while range(0, len(lst)):
+            if lst[i]==lst[i+1]:
+                lst.pop(i+1)
+            return
+        
+

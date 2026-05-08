@@ -1,0 +1,9 @@
+
+Ant
+Cardinal
+Deer
+Duck
+Fox
+Goose
+Raccoon
+Squirrel

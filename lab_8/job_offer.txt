@@ -1,0 +1,18 @@
+OFFER OF EMPLOYMENT
+
+Company: [COMPANY]
+Position: [POSITION]
+Candidate: [CANDIDATE]
+
+We are pleased to offer you the position described above.
+
+Manager Approval: [MANAGER_SIG]
+Manager Initials: [MANAGER_INIT]
+
+HR Approval: [HR_SIG]
+HR Initials: [HR_INIT]
+
+COO Approval: [COO_SIG]
+COO Initials: [COO_INIT]
+
+Date: [DATE]

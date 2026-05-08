@@ -1,0 +1,164 @@
+# Exam practice
+
+
+# Function 1
+def sum_function_new(lst):
+    total = 0
+    for i in range (0, len(lst)):
+        if lst[i] > 0:
+            total += lst[i]
+    return total
+
+# Function 2
+def count_even(lst):
+    count = 0
+    for i in range(0, len(lst)):
+        if lst[i] % 2 == 0:
+            count += 1
+    return count
+    
+
+# Function 3
+def largest_difference(lst):
+    difference = 0
+    record = 0
+    if len(lst) >= 2:
+        for i in range(1, len(lst)):
+            difference = lst[i] - lst[i - 1]
+            if abs(difference) > record:
+                record = abs(difference)
+    return record
+
+
+# Function 4
+
+def remove_pair(lst):
+    if len(lst) > 1:
+        while range(0, len(lst)):
+            if lst[i]==lst[i+1]:
+                lst.pop(i+1)
+            return
+
+def remove_pair2(lst):
+    if len(lst) > 1:
+        while range(0, len(lst)):
+            if lst[i]==lst[i+1]:
+                lst.pop(i+1)
+            return
+
+# Function 5
+
+def first_value_more(lst):
+    seen = []
+    for num in lst:
+        if num in seen:
+            return num
+        seen.append(num)
+    return None
+
+
+def first_value(lst):
+
+    seen = []
+    for i in range(0, len(lst)):
+        if i in seen:
+            return i
+        seen.append(i)
+    return None
+
+
+# Function 6
+
+def two_smallest(lst):
+    smallest = lst[0]
+    Secondsmallest = [1]
+    for i in range(0, len(lst)):
+        if lst[i] < smallest:
+            Secondsmallest = smallest
+            smallest = lst[i]
+        elif lst[i] < Secondsmallest:
+            Secondsmallest = lst[i]
+    return(smallest, Secondsmallest)
+
+
+
+def two_smallest(lst):
+    lstSorted = lst.sort()
+    value1 = lstSorted[1]
+    value2 = lstSorted[2]
+    # Now part in tuple
+    return(value1, value2)
+
+
+# Function 7
+
+def character_mapping(s):
+    my_dictionary = {}
+
+    for i in range(0, len(s)):
+        if s[i] in my_dictionary:
+            my_dictionary[s[i]] += 1
+        else:
+            my_dictionary[s[i]] = 1
+    return my_dictionary
+
+# Function 8
+
+def length_function(lst):
+    my_dictionary = {} # creates new dictionary
+    for i in range(0, len(lst)): # iterates through list
+        #lst[i] = my_dictionary # moves lst[i] which is a single word at that particlar index in my list into my dictionary (sets it as a 'key')
+        my_dictionary[lst[i]] = len(lst[i]) # this assigns a number to that key (or word) we added to the dictionary in the previous line
+    return my_dictionary # function returns the dictionary
+
+
+# Function 9 
+
+def sum_function(d):
+    total = 0
+    for i in d:
+        value = d[i]
+        total += value
+    return total
+
+
+
+# Function 10
+
+def key_with_largest_value(d):
+    recordKey = ""
+    record = 0
+    for i in d:
+        if d[i] > record:
+            record = d[i]
+            recordKey = i
+    return recordKey
+
+
+# Function 11
+
+def count_integer(lst):
+    my_dictionary = {}
+    
+    for i in range(0, len(lst)):
+        value = 0
+        for j in range(0, len(lst)):
+            if j
+            value += 1
+
+
+
+student = {"nameOne": "Allice", "ageOne": 20, "gradeOne": "A",
+           "nameTwo": "Allice", "ageTwo": 20, "gradeTwo": "A",
+           "nameThree": "Allice", "ageThree": 20, "gradeThree": "A"}
+
+# print(student["name"])
+# print(student["age"])
+#print(student.get("height"))
+
+student["nameOne"] = "Allice"
+student["nameTwo"] = "Arlen"
+student["nameThree"] = "Charlie"
+print(student)
+
+

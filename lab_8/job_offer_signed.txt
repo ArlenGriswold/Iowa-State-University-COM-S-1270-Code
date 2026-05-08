@@ -1,0 +1,18 @@
+OFFER OF EMPLOYMENT
+
+Company: [COMPANY]
+Position: [POSITION]
+Candidate: [CANDIDATE]
+
+We are pleased to offer you the position described above.
+
+Manager Approval: Steve Jobs
+Manager Initials: SJ
+
+HR Approval: John Doe
+HR Initials: JD
+
+COO Approval: Tim Cook
+COO Initials: TC
+
+Date: 09/02/2015
